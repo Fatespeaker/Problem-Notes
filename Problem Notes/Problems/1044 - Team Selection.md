@@ -1,0 +1,3 @@
+This was my first exposure to "meet in the middle" I think.
+
+For this problem, iterating through all subsets is slow. A better approach is to generate all subsets on one side, then categorize them based on their popcounts. Store the difference between team 1 and 2 sums. Then, we can iterate through all subsets of the second half. For each subset, we can use binary search to find the closest-to-0 total difference (sum of differences as close to 0 as possible, matching subset value is closest as possible to -value of current subset). 

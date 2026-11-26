@@ -1,0 +1,1 @@
+This problem is trivial. We can use segment tree of pairs $\{\text{value}, \text{index}\}$. Then we just need to find the 2 maximum values on a range. To do this, we can find the first maximum, then check the two subsegments created from splitting the original range in half at the index of the first maximum. Answer to query is sum of the maximums.
