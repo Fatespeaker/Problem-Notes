@@ -7,6 +7,7 @@ My notes for competitive programming problems from various platforms. Some conta
 [[AtCoder]]
 [[DMOJ]]
 [[Leetcode]]
+[[BOJ]]
 # Olympiads
 [[USACO]]
 [[IOI]]
@@ -14,7 +15,6 @@ My notes for competitive programming problems from various platforms. Some conta
 [[CCC]]
 [[Balkan OI]]
 [[Baltic OI]]
-
 # Minor Competitions
 [[CALICO]]
 [[MITIT]]
