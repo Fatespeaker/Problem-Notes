@@ -1,0 +1,1 @@
+This problem is very simple. When we decrease the hair length, we eliminate inversions involving hair strands with the smaller being length $\geq$ the cut length. We can use a segment tree to count the number of earlier taller hairs. Then, add this result to the result at index equal to the value of current hair+1. We then suffix sum this to achieve our result.
