@@ -1,2 +1,3 @@
 # BCD18
-To be added later
+[[DOJ 1145 - RAM Purchase]]
+[[DOJ 1146 - Training Data]]

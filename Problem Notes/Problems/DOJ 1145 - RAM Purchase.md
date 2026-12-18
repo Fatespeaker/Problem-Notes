@@ -1,0 +1,1 @@
+The more we operate, the less we obtain from operation A. We can simply keep using option A while it is optimal, then switch to B for the rest of the operations. Very easy problem.
